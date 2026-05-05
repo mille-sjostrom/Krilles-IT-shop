@@ -1,0 +1,22 @@
+body {
+    background-image: url("KrillesITShop.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+nav a {
+    color: cyan;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 20px;
+}
+
+h1 {
+    font-size: 55px;
+}
